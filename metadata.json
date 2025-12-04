@@ -1,0 +1,7 @@
+{
+  "name": "Gesture Eyes",
+  "description": "Interactive animated eyes that respond to hand gestures via webcam using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
